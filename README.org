@@ -1,0 +1,16 @@
+* Usage
+
+*ONLY TESTED On Archlinux*
+
+** build
+
+#+begin_src bash
+  ./make-roots.sh
+#+end_src
+
+** run
+
+#+begin_src bash
+  source env.sh
+  ./run.sh
+#+end_src
